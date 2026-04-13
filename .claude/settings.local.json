@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch:*)",
+      "Bash(npm --version)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(mv CLAUDE.md /tmp/CLAUDE.md)",
+      "Bash(mv /tmp/CLAUDE.md CLAUDE.md)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/api/environments)",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s -X POST http://localhost:3000/api/environments -H 'Content-Type: application/json' -d '{\"name\":\"staging\",\"aws_profile\":\"default\"}')",
+      "Bash(curl -s -X POST http://localhost:3000/api/environments/1/projects -H 'Content-Type: application/json' -d '{\"name\":\"networking\",\"s3_bucket\":\"my-tf-state\",\"s3_key\":\"prod/networking/terraform.tfstate\"}')",
+      "Bash(curl -s http://localhost:3000/environments)",
+      "Bash(curl -sL \"https://app.pulumi.com/assets/cloud-providers/aws-on-light.svg\" -o /Users/avihai/Work/training/terraform-viewer/public/icons/aws.svg)",
+      "Bash(curl -sL \"https://www.svgrepo.com/download/510970/external-link.svg\" -o /Users/avihai/Work/training/terraform-viewer/public/icons/external-link.svg)",
+      "Bash(python3 -c \"from PIL import Image; print\\('pillow ok'\\)\")",
+      "Bash(pip3 install:*)",
+      "Bash(python3:*)",
+      "Bash(lsof -ti:3000,3001)",
+      "Bash(xargs kill:*)"
+    ]
+  }
+}
